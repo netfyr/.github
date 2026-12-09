@@ -15,3 +15,8 @@ contributions.
 
 Chat with us in **#netfyr** on
 [CNCF Slack](https://communityinviter.com/apps/cloud-native/cncf).
+
+## License
+
+This profile text is licensed under the Apache License, Version 2.0. See
+[LICENSE](https://github.com/netfyr/.github/blob/main/LICENSE).
